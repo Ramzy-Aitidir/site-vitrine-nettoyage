@@ -3,9 +3,11 @@
 Site vitrine d'une page pour une entreprise de nettoyage, construit autour d'un seul
 objectif : faire remplir le formulaire de demande de devis.
 
-Réalisé pour un client réel (société de nettoyage bordelaise), puis republié ici en
-version de démonstration : le nom, les coordonnées, le SIRET, le logo et les photos
-ont été remplacés par des éléments fictifs.
+Réalisé pour un client réel (société de nettoyage bordelaise) : client trouvé
+moi-même, acompte encaissé. La mise en ligne chez le client est en attente : en
+attendant, le site est présenté ici en version de démonstration, où le nom, les
+coordonnées, le SIRET, le logo et les photos ont été remplacés par des éléments
+fictifs.
 
 **Démo en ligne :** https://ramzy-aitidir.github.io/site-vitrine-nettoyage/
 
@@ -55,4 +57,6 @@ confidentialite.html    politique de confidentialité
 2. Remplacer le logo dessiné en SVG et les illustrations de la galerie par le logo
    et les photos de l'entreprise.
 3. Mettre en place le script de réception du formulaire, ou basculer sur un service
+   de formulaire hébergé.
+ réception du formulaire, ou basculer sur un service
    de formulaire hébergé.
