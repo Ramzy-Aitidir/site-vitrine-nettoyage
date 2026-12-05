@@ -33,8 +33,9 @@ fictifs.
   générées à partir de lui, donc en ajouter une ne demande aucun HTML.
 - Si une information de `CONFIG` est vide, la ligne correspondante disparaît
   automatiquement du bloc contact.
-- Envoi du formulaire : `fetch` vers un script PHP sur l'hébergement, avec une
-  variante pour les formulaires Netlify, détectée automatiquement.
+- Envoi du formulaire : `fetch` vers un script PHP prévu pour un hébergement OVH
+  (script non inclus dans cette démo), avec une variante pour les formulaires
+  Netlify, détectée automatiquement.
 - Sur GitHub Pages, le formulaire passe en mode démo : rien n'est envoyé, et l'écran
   de confirmation l'indique.
 
@@ -57,6 +58,4 @@ confidentialite.html    politique de confidentialité
 2. Remplacer le logo dessiné en SVG et les illustrations de la galerie par le logo
    et les photos de l'entreprise.
 3. Mettre en place le script de réception du formulaire, ou basculer sur un service
-   de formulaire hébergé.
- réception du formulaire, ou basculer sur un service
    de formulaire hébergé.
